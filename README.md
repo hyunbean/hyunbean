@@ -16,6 +16,8 @@ AI를 가속 도구로 쓰되 판단과 검증은 사람이 책임진다는 원�
 
 ## Contact
 
+🌐 [hyunbean.github.io](https://hyunbean.github.io)
+
 📧 guszhd95@gmail.com
 
 💼 [LinkedIn](https://www.linkedin.com/in/%ED%98%84%EB%B9%88-%E2%80%8D%EC%8B%A0-171826426/)
